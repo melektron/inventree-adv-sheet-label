@@ -295,6 +295,28 @@ LAYOUTS = {
         row_spacing=0,
         corner_radius=0
     ),
+    "4221": SheetLayout(
+        display_name="HERMA 4221 Rating plate labels",
+        page_size=PAPER_SIZES["A4"],
+        label_width=45.7,
+        label_height=21.2,
+        columns=4,
+        rows=12,
+        column_spacing=2.6,
+        row_spacing=0,
+        corner_radius=0
+    ),
+    "4333": SheetLayout(
+        display_name="HERMA 4333 Rating plate labels",
+        page_size=PAPER_SIZES["A4"],
+        label_width=25.4,
+        label_height=10,
+        columns=7,
+        rows=27,
+        column_spacing=2.5,
+        row_spacing=0,
+        corner_radius=1
+    ),
 }
 
 LAYOUT_SELECT_OPTIONS = [
